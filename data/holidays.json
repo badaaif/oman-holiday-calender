@@ -1,67 +1,128 @@
 {
   "country": "OM",
   "timezone": "Asia/Muscat",
-  "lastUpdated": "2026-04-24",
-  "source": "Manual seed data; can be updated by GitHub Actions from a public holidays API.",
+  "lastUpdated": "2026-12-23",
+  "source": "Oman Council of Ministers’ 2027 holiday schedule, announced 2026-12-23 (Oman News Agency reporting).",
+  "sourceUrl": "https://timesofoman.com/article/180736-oman-announces-public-holidays-for-2027",
   "holidays": [
     {
-      "start": "2026-05-27T00:00:00+04:00",
-      "end": "2026-05-31T23:59:59+04:00",
-      "status": "tentative",
+      "start": "2027-01-13T00:00:00+04:00",
+      "end": "2027-01-13T23:59:59.999+04:00",
+      "status": "confirmed",
+      "ar": {
+        "name": "إجازة الإسراء والمعراج (١٤٤٨ هـ)",
+        "date": "13 يناير 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
+      },
+      "en": {
+        "name": "Isra and Mi’raj Holiday (1448 AH)",
+        "date": "January 13, 2027",
+        "note": "Observed date in the announced schedule."
+      }
+    },
+    {
+      "start": "2027-01-14T00:00:00+04:00",
+      "end": "2027-01-14T23:59:59.999+04:00",
+      "status": "confirmed",
+      "ar": {
+        "name": "إجازة يوم تولّي السلطان مقاليد الحكم",
+        "date": "14 يناير 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
+      },
+      "en": {
+        "name": "Sultan’s Accession Day Holiday",
+        "date": "January 14, 2027",
+        "note": "Observed date in the announced schedule."
+      }
+    },
+    {
+      "start": "2027-03-08T00:00:00+04:00",
+      "end": "2027-03-12T23:59:59.999+04:00",
+      "status": "announced",
+      "ar": {
+        "name": "إجازة عيد الفطر",
+        "date": "8–12 مارس 2027",
+        "note": "ضمن الجدول المُعلن؛ تُراجع التواريخ عند صدور البيان الخاص بالإجازة."
+      },
+      "en": {
+        "name": "Eid Al Fitr Holiday",
+        "date": "March 8–12, 2027",
+        "note": "Part of the announced schedule; check again when the specific holiday notice is issued."
+      }
+    },
+    {
+      "start": "2027-05-16T00:00:00+04:00",
+      "end": "2027-05-19T23:59:59.999+04:00",
+      "status": "announced",
       "ar": {
         "name": "إجازة عيد الأضحى",
-        "date": "27–31 مايو 2026",
-        "note": "قابلة للتأكيد حسب الرؤية والإعلان الرسمي."
+        "date": "16–19 مايو 2027",
+        "note": "ضمن الجدول المُعلن؛ تُراجع التواريخ عند صدور البيان الخاص بالإجازة."
       },
       "en": {
         "name": "Eid Al Adha Holiday",
-        "date": "May 27–31, 2026",
-        "note": "Subject to official confirmation and moon sighting."
+        "date": "May 16–19, 2027",
+        "note": "Part of the announced schedule; check again when the specific holiday notice is issued."
       }
     },
     {
-      "start": "2026-06-18T00:00:00+04:00",
-      "end": "2026-06-18T23:59:59+04:00",
-      "status": "tentative",
+      "start": "2027-06-06T00:00:00+04:00",
+      "end": "2027-06-06T23:59:59.999+04:00",
+      "status": "confirmed",
       "ar": {
-        "name": "رأس السنة الهجرية",
-        "date": "18 يونيو 2026",
-        "note": "قد تخضع للتأكيد الرسمي."
+        "name": "إجازة رأس السنة الهجرية",
+        "date": "6 يونيو 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
       },
       "en": {
-        "name": "Islamic New Year",
-        "date": "June 18, 2026",
-        "note": "May be subject to official confirmation."
+        "name": "Hijri New Year Holiday",
+        "date": "June 6, 2027",
+        "note": "Observed date in the announced schedule."
       }
     },
     {
-      "start": "2026-08-27T00:00:00+04:00",
-      "end": "2026-08-27T23:59:59+04:00",
-      "status": "tentative",
+      "start": "2027-08-15T00:00:00+04:00",
+      "end": "2027-08-15T23:59:59.999+04:00",
+      "status": "confirmed",
       "ar": {
-        "name": "المولد النبوي الشريف",
-        "date": "27 أغسطس 2026",
-        "note": "قد تخضع للتأكيد الرسمي."
+        "name": "إجازة المولد النبوي الشريف",
+        "date": "15 أغسطس 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
       },
       "en": {
-        "name": "Prophet Muhammad's Birthday",
-        "date": "August 27, 2026",
-        "note": "May be subject to official confirmation."
+        "name": "Prophet Muhammad’s Birthday Holiday",
+        "date": "August 15, 2027",
+        "note": "Observed date in the announced schedule."
       }
     },
     {
-      "start": "2026-11-25T00:00:00+04:00",
-      "end": "2026-11-26T23:59:59+04:00",
+      "start": "2027-11-24T00:00:00+04:00",
+      "end": "2027-11-25T23:59:59.999+04:00",
       "status": "confirmed",
       "ar": {
         "name": "إجازة اليوم الوطني",
-        "date": "25–26 نوفمبر 2026",
-        "note": "إجازة وطنية لمدة يومين."
+        "date": "24–25 نوفمبر 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
       },
       "en": {
         "name": "National Day Holiday",
-        "date": "November 25–26, 2026",
-        "note": "Two-day national holiday."
+        "date": "November 24–25, 2027",
+        "note": "Observed date in the announced schedule."
+      }
+    },
+    {
+      "start": "2027-12-26T00:00:00+04:00",
+      "end": "2027-12-26T23:59:59.999+04:00",
+      "status": "confirmed",
+      "ar": {
+        "name": "إجازة الإسراء والمعراج (١٤٤٩ هـ)",
+        "date": "26 ديسمبر 2027",
+        "note": "تاريخ الإجازة حسب الجدول المُعلن."
+      },
+      "en": {
+        "name": "Isra and Mi’raj Holiday (1449 AH)",
+        "date": "December 26, 2027",
+        "note": "Observed date in the announced schedule."
       }
     }
   ]
